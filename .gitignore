@@ -1,0 +1,16 @@
+# Python bytecode and caches
+__pycache__/
+*.pyc
+
+# Pytest and VS Code settings
+.pytest_cache/
+.vscode/
+
+# Playwright browser state
+user_data/
+
+# Data and environment
+market_data.csv
+.env
+venv/
+.venv/
